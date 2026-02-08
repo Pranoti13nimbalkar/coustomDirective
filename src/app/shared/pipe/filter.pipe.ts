@@ -13,7 +13,7 @@ export class FilterPipe implements PipeTransform {
    if(!arr){
     return   []
    }
-   let filterArr = arr.filter(p=>(p.role.concat(p.name).concat(p.role)).toLowerCase().includes(searchedVal.toLowerCase()))
+    let filterArr=  arr.filter(pArr=> (pArr.name.concat(pArr.role).concat( pArr.team)).toLowerCase().includes(searchedVal.toLowerCase()))
    return filterArr
   }
   
